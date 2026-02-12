@@ -1,0 +1,12 @@
+.raster{
+  width:100px;
+
+}
+.vecotr{
+  width:100px;
+}
+.kiwi-container{
+  width:300px;
+  height:300px;
+  background-image: url(../images/kiwi.svg);
+}
